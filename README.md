@@ -27,3 +27,7 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
    To make the `github-activity` command available everywhere on your system, run:
 ```bash
    npm link
+
+   ## 🏆 Challenge Source
+
+This project was built following the project requirements from the backend learning track on [roadmap.sh](https://roadmap.sh/projects/github-user-activity).
