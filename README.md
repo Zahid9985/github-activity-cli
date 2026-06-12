@@ -1,5 +1,7 @@
 # GitHub Activity CLI 
 
+**🔗 Project URL:** [https://github.com/Zahid9985/github-activity-cli](https://github.com/Zahid9985/github-activity-cli)
+
 A sleek, fast command-line interface (CLI) tool to fetch and display the recent public activity of any GitHub user right in your terminal. 
 
 Built entirely from scratch using **native Node.js modules**—no external libraries or dependencies were used!
